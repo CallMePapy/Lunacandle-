@@ -2,22 +2,22 @@
 // Product photos are stored in the images folder.
 const products = [
   {
-    image: "images/winter-glow.jpg",
+    image:"images/winter-glow.jpg",
     name: { fa: "Winter Glow", en: "Winter Glow", tr: "Winter Glow" },
     price: "980 T",
   },
   {
-    image: "images/palmier.jpg",
+    image:"images/palmier.jpg",
     name: { fa: "Palmier", en: "Palmier", tr: "Palmier" },
     price: "420 T",
   },
   {
-    image: "images/swan.jpg",
+    image:"images/swan.jpg",
     name: { fa: "Swan", en: "Swan", tr: "Swan" },
     price: "500 T",
   },
   {
-    image: "images/strawberry-jam.jpg",
+    image:"images/strawberry-jam.jpg",
     name: { fa: "Strawberry Jam", en: "Strawberry Jam", tr: "Strawberry Jam" },
     price: "700 T",
   },
