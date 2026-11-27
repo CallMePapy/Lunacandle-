@@ -1,27 +1,24 @@
-/*
-  ADD / EDIT PRODUCTS HERE
-  1) Put each product photo in the images folder.
-  2) Set image to "images/your-photo.jpg"
-  3) Write the name, price and currency.
-  4) Copy a product object to add another candle.
-*/
+// LunaCandle products
+// Product photos are stored in the images folder.
 const products = [
   {
-    image: "", // Example: "images/candle-01.jpg"
-    name: { fa: "شمع شماره یک", en: "Candle No. 01", tr: "Mum No. 01" },
-    price: "—",
-    currency: { fa: "تومان", en: "Toman", tr: "Toman" }
+    image: "images/winter-glow.jpg",
+    name: { fa: "Winter Glow", en: "Winter Glow", tr: "Winter Glow" },
+    price: "980 T",
   },
   {
-    image: "",
-    name: { fa: "شمع شماره دو", en: "Candle No. 02", tr: "Mum No. 02" },
-    price: "—",
-    currency: { fa: "تومان", en: "Toman", tr: "Toman" }
+    image: "images/palmier.jpg",
+    name: { fa: "Palmier", en: "Palmier", tr: "Palmier" },
+    price: "420 T",
   },
   {
-    image: "",
-    name: { fa: "شمع شماره سه", en: "Candle No. 03", tr: "Mum No. 03" },
-    price: "—",
-    currency: { fa: "تومان", en: "Toman", tr: "Toman" }
-  }
+    image: "images/swan.jpg",
+    name: { fa: "Swan", en: "Swan", tr: "Swan" },
+    price: "500 T",
+  },
+  {
+    image: "images/strawberry-jam.jpg",
+    name: { fa: "Strawberry Jam", en: "Strawberry Jam", tr: "Strawberry Jam" },
+    price: "700 T",
+  },
 ];
