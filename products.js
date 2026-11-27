@@ -40,5 +40,5 @@ const products = [
     },
     price: "700",
     currency: { fa: "T", en: "T", tr: "T" }
-  },
+  }
 ];
