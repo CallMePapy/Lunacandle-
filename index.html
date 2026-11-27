@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="LunaCandle — شمع‌هایی برای لحظه‌های آرام‌تر">
+  <title>LunaCandle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="LunaCandle home">luna<span>candle</span></a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <div class="language-switch" role="group" aria-label="Language">
+        <button class="lang active" data-lang="fa">FA</button>
+        <button class="lang" data-lang="en">EN</button>
+        <button class="lang" data-lang="tr">TR</button>
+      </div>
+      <a class="instagram-link" href="https://instagram.com/lunaacandle" target="_blank" rel="noopener">
+        <span data-i18n="instagram">اینستاگرام</span><span class="arrow">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow" data-i18n="eyebrow">HANDPOURED · MADE WITH CARE</p>
+      <h1 data-i18n="headline">لحظه‌ها را<br><em>روشن‌تر</em> کن.</h1>
+      <p class="intro-note" data-i18n="subline">شمع‌هایی برای حالِ خوبِ خانه</p>
+      <a class="discover" href="#collection"><span data-i18n="discover">مشاهده مجموعه</span><span>↓</span></a>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="collectionEyebrow">THE COLLECTION</p>
+          <h2 data-i18n="collectionTitle">منتخب شمع‌ها</h2>
+        </div>
+        <span class="item-count" id="itemCount">03 — 00</span>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="wordmark" href="#">luna<span>candle</span></a>
+      <p data-i18n="footerLine">نورِ کوچک، حسِ بزرگ.</p>
+    </div>
+    <div class="footer-contact">
+      <a href="https://instagram.com/lunaacandle" target="_blank" rel="noopener">@lunaacandle <span>↗</span></a>
+      <a href="tel:09033570837" dir="ltr">09033570837</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> LunaCandle</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
